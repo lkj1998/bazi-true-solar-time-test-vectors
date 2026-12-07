@@ -1,0 +1,26 @@
+{
+  "name": "bazi-true-solar-time-test-vectors",
+  "version": "1.0.0",
+  "description": "Open reproducible True Solar Time (NOAA Equation of Time + IANA) and 24 Solar Terms boundary test vectors for Chinese BaZi calculators.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://nextmove.im/methodology",
+  "keywords": [
+    "bazi",
+    "four-pillars",
+    "true-solar-time",
+    "equation-of-time",
+    "solar-terms",
+    "chinese-calendar",
+    "i-ching",
+    "qimen-dunjia",
+    "test-vectors",
+    "astronomy"
+  ],
+  "scripts": {
+    "test": "node verify.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

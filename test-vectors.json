@@ -1,0 +1,132 @@
+{
+  "schemaVersion": "1.0.0",
+  "source": "https://nextmove.im/methodology",
+  "calculator": "https://nextmove.im/bazi/calculator",
+  "license": "MIT",
+  "equationOfTimeModel": {
+    "formula": "E(n) = 9.87 * sin(2B) - 7.53 * cos(B) - 1.50 * sin(B), B = 2*pi*(n - 81)/365, linearly interpolated across UTC day fraction",
+    "apparentSolarTime": "recordedClockMinutes + 4 * longitudeDeg - utcOffsetMinutes + E"
+  },
+  "vectors": [
+    {
+      "id": "hk-2024-03-16-1110",
+      "category": "birthplace-vs-later-home",
+      "location": "Hong Kong",
+      "timeZone": "Asia/Hong_Kong",
+      "utcOffsetMinutes": 480,
+      "longitudeDeg": 114.169,
+      "recordedLocal": "2024-03-16T11:10:00",
+      "expectedApparentSolarClock": "10:37:39",
+      "expectedPillars": { "year": "甲辰", "month": "丁卯", "day": "己卯", "hour": "己巳" },
+      "referenceUrl": "https://nextmove.im/methodology#inputs"
+    },
+    {
+      "id": "london-2024-03-16-1110",
+      "category": "birthplace-vs-later-home",
+      "location": "London (wrong re-entry control)",
+      "timeZone": "Europe/London",
+      "utcOffsetMinutes": 0,
+      "longitudeDeg": -0.128,
+      "recordedLocal": "2024-03-16T11:10:00",
+      "expectedApparentSolarClock": "11:00:33",
+      "expectedPillars": { "year": "甲辰", "month": "丁卯", "day": "己卯", "hour": "庚午" },
+      "referenceUrl": "https://nextmove.im/methodology#inputs"
+    },
+    {
+      "id": "shanghai-2025-01-15-1200",
+      "category": "ambiguous-cst-disambiguation",
+      "location": "Shanghai",
+      "timeZone": "Asia/Shanghai",
+      "utcOffsetMinutes": 480,
+      "longitudeDeg": 121.4737,
+      "recordedLocal": "2025-01-15T12:00:00",
+      "expectedApparentSolarClock": "11:56:29",
+      "expectedPillars": { "year": "甲辰", "month": "丁丑", "day": "甲申", "hour": "庚午" },
+      "referenceUrl": "https://nextmove.im/methodology#inputs"
+    },
+    {
+      "id": "chicago-2025-01-15-1200",
+      "category": "ambiguous-cst-disambiguation",
+      "location": "Chicago",
+      "timeZone": "America/Chicago",
+      "utcOffsetMinutes": -360,
+      "longitudeDeg": -87.6298,
+      "recordedLocal": "2025-01-15T12:00:00",
+      "expectedApparentSolarClock": "11:59:52",
+      "expectedPillars": { "year": "甲辰", "month": "丁丑", "day": "甲申", "hour": "庚午" },
+      "referenceUrl": "https://nextmove.im/methodology#inputs"
+    },
+    {
+      "id": "hk-2024-03-16-1332-ref",
+      "category": "quarter-degree-longitude-sensitivity",
+      "location": "Hong Kong (reference longitude)",
+      "timeZone": "Asia/Hong_Kong",
+      "utcOffsetMinutes": 480,
+      "longitudeDeg": 114.169,
+      "recordedLocal": "2024-03-16T13:32:00",
+      "expectedApparentSolarClock": "12:59:40",
+      "expectedPillars": { "year": "甲辰", "month": "丁卯", "day": "己卯", "hour": "庚午" },
+      "referenceUrl": "https://nextmove.im/methodology#inputs"
+    },
+    {
+      "id": "hk-2024-03-16-1332-east-025",
+      "category": "quarter-degree-longitude-sensitivity",
+      "location": "Hong Kong (+0.25 deg east control)",
+      "timeZone": "Asia/Hong_Kong",
+      "utcOffsetMinutes": 480,
+      "longitudeDeg": 114.419,
+      "recordedLocal": "2024-03-16T13:32:00",
+      "expectedApparentSolarClock": "13:00:40",
+      "expectedPillars": { "year": "甲辰", "month": "丁卯", "day": "己卯", "hour": "辛未" },
+      "referenceUrl": "https://nextmove.im/methodology#inputs"
+    },
+    {
+      "id": "hk-2025-02-18-1800-yushui-before",
+      "category": "zhongqi-month-unchanged",
+      "location": "Hong Kong (7 min before Yu Shui zhongqi)",
+      "timeZone": "Asia/Hong_Kong",
+      "utcOffsetMinutes": 480,
+      "longitudeDeg": 114.169,
+      "recordedLocal": "2025-02-18T18:00:00",
+      "expectedApparentSolarClock": "17:22:16",
+      "expectedPillars": { "year": "乙巳", "month": "戊寅", "day": "戊午", "hour": "辛酉" },
+      "referenceUrl": "https://nextmove.im/learn/en/wuxing/04-calendar"
+    },
+    {
+      "id": "hk-2025-02-18-1815-yushui-after",
+      "category": "zhongqi-month-unchanged",
+      "location": "Hong Kong (8 min after Yu Shui zhongqi)",
+      "timeZone": "Asia/Hong_Kong",
+      "utcOffsetMinutes": 480,
+      "longitudeDeg": 114.169,
+      "recordedLocal": "2025-02-18T18:15:00",
+      "expectedApparentSolarClock": "17:37:16",
+      "expectedPillars": { "year": "乙巳", "month": "戊寅", "day": "戊午", "hour": "辛酉" },
+      "referenceUrl": "https://nextmove.im/learn/en/wuxing/04-calendar"
+    },
+    {
+      "id": "hk-2025-03-05-1600-jingzhe-before",
+      "category": "jie-month-boundary-switch",
+      "location": "Hong Kong (7 min before Jing Zhe jie)",
+      "timeZone": "Asia/Hong_Kong",
+      "utcOffsetMinutes": 480,
+      "longitudeDeg": 114.169,
+      "recordedLocal": "2025-03-05T16:00:00",
+      "expectedApparentSolarClock": "15:24:31",
+      "expectedPillars": { "year": "乙巳", "month": "戊寅", "day": "癸酉", "hour": "庚申" },
+      "referenceUrl": "https://nextmove.im/learn/en/wuxing/04-calendar"
+    },
+    {
+      "id": "hk-2025-03-05-1615-jingzhe-after",
+      "category": "jie-month-boundary-switch",
+      "location": "Hong Kong (8 min after Jing Zhe jie)",
+      "timeZone": "Asia/Hong_Kong",
+      "utcOffsetMinutes": 480,
+      "longitudeDeg": 114.169,
+      "recordedLocal": "2025-03-05T16:15:00",
+      "expectedApparentSolarClock": "15:39:31",
+      "expectedPillars": { "year": "乙巳", "month": "己卯", "day": "癸酉", "hour": "庚申" },
+      "referenceUrl": "https://nextmove.im/learn/en/wuxing/04-calendar"
+    }
+  ]
+}

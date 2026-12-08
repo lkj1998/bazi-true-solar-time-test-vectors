@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "1.0.0",
+  "schemaVersion": "1.1.0",
   "source": "https://nextmove.im/methodology",
   "calculator": "https://nextmove.im/bazi/calculator",
   "license": "MIT",
@@ -81,6 +81,54 @@
       "referenceUrl": "https://nextmove.im/methodology#inputs"
     },
     {
+      "id": "tokyo-2024-03-20-1115",
+      "category": "tokyo-vs-seoul-same-timezone",
+      "location": "Tokyo (UTC+09:00, east of 135 deg E)",
+      "timeZone": "Asia/Tokyo",
+      "utcOffsetMinutes": 540,
+      "longitudeDeg": 139.692,
+      "recordedLocal": "2024-03-20T11:15:00",
+      "expectedApparentSolarClock": "11:25:57",
+      "expectedPillars": { "year": "甲辰", "month": "丁卯", "day": "癸未", "hour": "戊午" },
+      "referenceUrl": "https://nextmove.im/learn/en/wuxing/13-tokyo-seoul-hour-pillar"
+    },
+    {
+      "id": "seoul-2024-03-20-1115",
+      "category": "tokyo-vs-seoul-same-timezone",
+      "location": "Seoul (UTC+09:00, west of 135 deg E)",
+      "timeZone": "Asia/Seoul",
+      "utcOffsetMinutes": 540,
+      "longitudeDeg": 126.978,
+      "recordedLocal": "2024-03-20T11:15:00",
+      "expectedApparentSolarClock": "10:35:05",
+      "expectedPillars": { "year": "甲辰", "month": "丁卯", "day": "癸未", "hour": "丁巳" },
+      "referenceUrl": "https://nextmove.im/learn/en/wuxing/13-tokyo-seoul-hour-pillar"
+    },
+    {
+      "id": "hk-2025-02-03-2145-lichun-before",
+      "category": "lichun-year-month-boundary",
+      "location": "Hong Kong (25 min before 2025 Li Chun 22:10 HKT)",
+      "timeZone": "Asia/Hong_Kong",
+      "utcOffsetMinutes": 480,
+      "longitudeDeg": 114.169,
+      "recordedLocal": "2025-02-03T21:45:00",
+      "expectedApparentSolarClock": "21:07:38",
+      "expectedPillars": { "year": "甲辰", "month": "丁丑", "day": "癸卯", "hour": "癸亥" },
+      "referenceUrl": "https://nextmove.im/bazi/calculator#time-boundary-examples"
+    },
+    {
+      "id": "hk-2025-02-03-2245-lichun-after",
+      "category": "lichun-year-month-boundary",
+      "location": "Hong Kong (35 min after 2025 Li Chun 22:10 HKT)",
+      "timeZone": "Asia/Hong_Kong",
+      "utcOffsetMinutes": 480,
+      "longitudeDeg": 114.169,
+      "recordedLocal": "2025-02-03T22:45:00",
+      "expectedApparentSolarClock": "22:07:37",
+      "expectedPillars": { "year": "乙巳", "month": "戊寅", "day": "癸卯", "hour": "癸亥" },
+      "referenceUrl": "https://nextmove.im/bazi/calculator#time-boundary-examples"
+    },
+    {
       "id": "hk-2025-02-18-1800-yushui-before",
       "category": "zhongqi-month-unchanged",
       "location": "Hong Kong (7 min before Yu Shui zhongqi)",
@@ -127,6 +175,54 @@
       "expectedApparentSolarClock": "15:39:31",
       "expectedPillars": { "year": "乙巳", "month": "己卯", "day": "癸酉", "hour": "庚申" },
       "referenceUrl": "https://nextmove.im/learn/en/wuxing/04-calendar"
+    },
+    {
+      "id": "ny-2025-07-10-0030-late-zi",
+      "category": "solar-midnight-late-zi",
+      "location": "New York (EDT UTC-04:00, solar date crosses back to July 9)",
+      "timeZone": "America/New_York",
+      "utcOffsetMinutes": -240,
+      "longitudeDeg": -74.006,
+      "recordedLocal": "2025-07-10T00:30:00",
+      "expectedApparentSolarClock": "23:28:58",
+      "expectedPillars": { "year": "乙巳", "month": "癸未", "day": "己卯", "hour": "丙子" },
+      "referenceUrl": "https://nextmove.im/bazi/calculator#time-boundary-examples"
+    },
+    {
+      "id": "ny-2025-07-10-0130-early-zi",
+      "category": "solar-midnight-late-zi",
+      "location": "New York (EDT UTC-04:00, solar date advances to July 10)",
+      "timeZone": "America/New_York",
+      "utcOffsetMinutes": -240,
+      "longitudeDeg": -74.006,
+      "recordedLocal": "2025-07-10T01:30:00",
+      "expectedApparentSolarClock": "00:28:58",
+      "expectedPillars": { "year": "乙巳", "month": "癸未", "day": "庚辰", "hour": "丙子" },
+      "referenceUrl": "https://nextmove.im/bazi/calculator#time-boundary-examples"
+    },
+    {
+      "id": "ny-2025-11-02-0130-dst-edt",
+      "category": "dst-fallback-ambiguous-hour",
+      "location": "New York (first 01:30 under EDT UTC-04:00)",
+      "timeZone": "America/New_York",
+      "utcOffsetMinutes": -240,
+      "longitudeDeg": -74.006,
+      "recordedLocal": "2025-11-02T01:30:00",
+      "expectedApparentSolarClock": "00:50:23",
+      "expectedPillars": { "year": "乙巳", "month": "丙戌", "day": "乙亥", "hour": "丙子" },
+      "referenceUrl": "https://nextmove.im/bazi/calculator#time-boundary-examples"
+    },
+    {
+      "id": "ny-2025-11-02-0130-dst-est",
+      "category": "dst-fallback-ambiguous-hour",
+      "location": "New York (second 01:30 under EST UTC-05:00)",
+      "timeZone": "America/New_York",
+      "utcOffsetMinutes": -300,
+      "longitudeDeg": -74.006,
+      "recordedLocal": "2025-11-02T01:30:00",
+      "expectedApparentSolarClock": "01:50:23",
+      "expectedPillars": { "year": "乙巳", "month": "丙戌", "day": "乙亥", "hour": "丁丑" },
+      "referenceUrl": "https://nextmove.im/bazi/calculator#time-boundary-examples"
     }
   ]
 }

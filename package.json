@@ -1,6 +1,6 @@
 {
   "name": "bazi-true-solar-time-test-vectors",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Open reproducible True Solar Time (NOAA Equation of Time + IANA) and 24 Solar Terms boundary test vectors for Chinese BaZi calculators.",
   "type": "module",
   "license": "MIT",

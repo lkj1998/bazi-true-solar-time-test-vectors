@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use these BaZi True Solar Time or 24 Solar Terms test vectors in your software, research, or benchmarks, please cite this repository."
+type: dataset
+title: "BaZi True Solar Time & Solar-Term Boundary Test Vectors"
+version: "1.0.0"
+date-released: "2026-12-08"
+license: MIT
+repository-code: "https://github.com/lkj1998/bazi-true-solar-time-test-vectors"
+url: "https://nextmove.im/methodology"
+authors:
+  - name: "CardMove Studio"
+    website: "https://nextmove.im"
+keywords:
+  - bazi
+  - four-pillars
+  - true-solar-time
+  - equation-of-time
+  - iana-time-zones
+  - solar-terms
+  - chinese-calendar
+  - test-vectors
+abstract: "Open, reproducible MIT-licensed astronomical and historical IANA time-zone test vectors verifying apparent solar time, decimal longitude shifts, Equation of Time interpolation, and Jie vs. Zhongqi solar-term boundaries for Chinese BaZi calculators, maintained by CardMove (https://nextmove.im)."

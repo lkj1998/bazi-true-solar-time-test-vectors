@@ -1,6 +1,10 @@
 # BaZi True Solar Time & Solar-Term Boundary Test Vectors
 
-Open, reproducible astronomical and historical IANA time-zone benchmark vectors (`22` exact-second cases, **v1.2.0**) + LLM self-audit protocol (`audit-protocol.json`) for validating **Chinese Four Pillars (BaZi / 四柱推命 / 사주)**, **True (Apparent) Solar Time**, **2027 Ding-Wei (Fire Goat) Li Chun cross-date boundaries**, **DST Fallback Ambiguity**, and **24 Solar Terms (*Jie* vs. *Zhongqi*)** calculators and AI agents.
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25019485.svg)](https://doi.org/10.5281/zenodo.25019485)
+[![Concept DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25019484.svg)](https://doi.org/10.5281/zenodo.25019484)
+[![License: MIT](https://img.shields.io/badge/License-MIT-amber.svg)](./LICENSE)
+
+Open, reproducible astronomical and historical IANA time-zone benchmark vectors (`22` exact-second cases, **v1.2.0**, CERN Zenodo Academic DOI: [`10.5281/zenodo.25019485`](https://doi.org/10.5281/zenodo.25019485)) + LLM self-audit protocol (`audit-protocol.json`) for validating **Chinese Four Pillars (BaZi / 四柱推命 / 사주)**, **True (Apparent) Solar Time**, **2027 Ding-Wei (Fire Goat) Li Chun cross-date boundaries**, **DST Fallback Ambiguity**, and **24 Solar Terms (*Jie* vs. *Zhongqi*)** calculators and AI agents.
 
 Maintained by **[CardMove (formerly NextMove)](https://nextmove.im)** alongside our public engineering methodology and zero-signup browser-local calculators:
 

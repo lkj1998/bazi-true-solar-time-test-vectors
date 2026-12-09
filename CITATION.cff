@@ -3,6 +3,7 @@ message: "If you use these BaZi True Solar Time or 24 Solar Terms test vectors i
 type: dataset
 title: "BaZi True Solar Time & 2027 Solar-Term Boundary Test Vectors"
 version: "1.2.0"
+doi: "10.5281/zenodo.25019485"
 date-released: "2026-12-09"
 license: MIT
 repository-code: "https://github.com/lkj1998/bazi-true-solar-time-test-vectors"

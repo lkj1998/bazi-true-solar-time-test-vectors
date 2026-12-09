@@ -1,11 +1,14 @@
 # BaZi True Solar Time & Solar-Term Boundary Test Vectors
 
-Open, reproducible astronomical and historical IANA time-zone benchmark vectors (`18` exact-second cases) for validating **Chinese Four Pillars (BaZi / 四柱推命 / 사주)**, **True (Apparent) Solar Time**, **DST Fallback Ambiguity**, and **24 Solar Terms (*Jie* vs. *Zhongqi*)** calculators and AI agents.
+Open, reproducible astronomical and historical IANA time-zone benchmark vectors (`22` exact-second cases, **v1.2.0**) + LLM self-audit protocol (`audit-protocol.json`) for validating **Chinese Four Pillars (BaZi / 四柱推命 / 사주)**, **True (Apparent) Solar Time**, **2027 Ding-Wei (Fire Goat) Li Chun cross-date boundaries**, **DST Fallback Ambiguity**, and **24 Solar Terms (*Jie* vs. *Zhongqi*)** calculators and AI agents.
 
 Maintained by **[CardMove (formerly NextMove)](https://nextmove.im)** alongside our public engineering methodology and zero-signup browser-local calculators:
 
+- **2027 22-Vector Accuracy Audit & LLM Benchmark**: https://nextmove.im/methodology/benchmark
 - **Full Methodology & Edge Cases**: https://nextmove.im/methodology
 - **Free True Solar Time BaZi Calculator (browser-local, supports unknown birth time)**: https://nextmove.im/bazi/calculator
+- **Open-Source CardMove BaZi, Qi Men & I Ching MCP Server (MIT)**: https://github.com/lkj1998/cardmove-bazi-mcp
+- **Free Embeddable Lunar Calendar & Daily I Ching Widgets**: https://nextmove.im/embed
 - **Tokyo vs. Seoul 51-Minute Hour Pillar Comparison**: https://nextmove.im/learn/en/wuxing/13-tokyo-seoul-hour-pillar
 - **Hourly Qi Men Dun Jia Nine Palaces Calculator**: https://nextmove.im/qimen/calculator
 - **24 Chinese Solar Terms & Multi-Timezone Reference**: https://nextmove.im/solar-terms
@@ -13,10 +16,12 @@ Maintained by **[CardMove (formerly NextMove)](https://nextmove.im)** alongside 
 
 ---
 
-## Quick Benchmark Matrix (7 Edge Cases Most BaZi Engines Break)
+## Quick Benchmark Matrix (8 Edge Cases Most BaZi Engines & LLMs Break)
 
-| Edge Case Category | Test Pair (Recorded Civil Clock) | True Solar Clock | Resulting Pillars (Y · M · D · H) | Why Naive Engines Fail |
+| Edge Case Category | Test Pair (Recorded Civil Clock) | True Solar Clock | Resulting Pillars (Y · M · D · H) | Why Naive Engines & LLMs Fail |
 | :--- | :--- | :--- | :--- | :--- |
+| **2027 Ding-Wei Cross-Date NYC** | **New York** `2027-02-03 20:30` vs. `21:00` (`EST UTC−5`, Li Chun `20:46:18 EST`) | `20:19:52` vs. `20:49:52` (Feb 3) | `丙午 · 辛丑 · 癸丑 · 壬戌` vs. `丁未 · 壬寅 · 癸丑 · 壬戌` | 2027 Ding-Wei (Fire Goat) begins **Feb 3 evening in North America**, 3 days before CNY (Feb 6)! |
+| **2027 Ding-Wei Double-Longitude Trap** | **Hong Kong** `2027-02-04 09:30` vs. `10:00` (Li Chun `09:46:18 UTC+8`) | `08:52:34` vs. `09:22:34` | `丙午 · 辛丑 · 甲寅 · 戊辰` vs. `丁未 · 壬寅 · 甲寅 · 己巳` | At `10:00` HKT, HK solar clock is still `09:22:34` — double-applying longitude misses the 2027 switch! |
 | **Same-Timezone Longitude Gap** | **Tokyo** (`139.692° E`, `UTC+9`) vs. **Seoul** (`126.978° E`, `UTC+9`), `2024-03-20 11:15` | `11:25:57` vs. `10:35:05` (~51 min apart) | `甲辰 · 丁卯 · 癸未 · 戊午` vs. `甲辰 · 丁卯 · 癸未 · 丁巳` | Civil clock puts both in *Wu* (午) hour; Seoul actually falls in *Si* (巳). |
 | **Li Chun (*Start of Spring*) Boundary** | **Hong Kong** `2025-02-03 21:45` vs. `22:45` (HKO *Li Chun* `22:10 HKT`) | `21:07:38` vs. `22:07:37` | `甲辰 · 丁丑 · 癸卯 · 癸亥` vs. `乙巳 · 戊寅 · 癸卯 · 癸亥` | Applying longitude twice compares `22:07:37` solar against `22:10 HKT` and misses the Year/Month switch! |
 | **Jie vs. Zhongqi Solar Term** | **Hong Kong** across *Yu Shui* (`2025-02-18`) vs. *Jing Zhe* (`2025-03-05`) | `17:22:16`/`17:37:16` vs. `15:24:31`/`15:39:31` | Month stays `戊寅` across *Yu Shui*; flips `戊寅 → 己卯` across *Jing Zhe* | Confusing lunar new moons or *Zhongqi* with the 12 alternating *Jie* terms. |
@@ -45,11 +50,11 @@ npm test
 # or: node verify.mjs
 ```
 
-All **18 reference vectors** in `test-vectors.json` verify to the exact second against CardMove's published methodology tables and Hong Kong Observatory almanac references.
+All **22 reference vectors** in `test-vectors.json` verify to the exact second against CardMove's published methodology tables and Hong Kong Observatory almanac references. Reproducible LLM audit prompts are published in [`audit-protocol.json`](./audit-protocol.json).
 
-## Citation
+## Citation & Zenodo DOI Metadata
 
-See [`CITATION.cff`](./CITATION.cff) for machine-readable academic and LLM/benchmark citation metadata.
+Machine-readable citation metadata is provided in [`CITATION.cff`](./CITATION.cff) and [`.zenodo.json`](./.zenodo.json) for CERN Zenodo archival DOI minting.
 
 ## License
 

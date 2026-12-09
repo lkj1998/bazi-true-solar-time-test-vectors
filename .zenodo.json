@@ -1,0 +1,47 @@
+{
+  "title": "BaZi True Solar Time & 2027 Solar-Term Boundary Test Vectors (v1.2.0)",
+  "upload_type": "dataset",
+  "description": "Open, reproducible MIT-licensed astronomical and historical IANA time-zone benchmark dataset (22 exact-second test vectors) verifying apparent (True) Solar Time, NOAA Equation of Time linear interpolation, Tokyo vs. Seoul 51-minute longitude divergence, 2025 & 2027 Ding-Wei (Fire Goat) Li Chun boundaries (including Feb 3 evening North America cross-date transitions), Jie vs. Zhongqi solar-term rules, Late Zi solar midnight rollover, and US DST fallback repeated hours for Chinese Four Pillars (BaZi) engines and Large Language Model (LLM) accuracy audits. Maintained by CardMove (https://nextmove.im).",
+  "creators": [
+    {
+      "name": "CardMove Studio",
+      "affiliation": "CardMove (https://nextmove.im)"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "BaZi",
+    "Four Pillars of Destiny",
+    "True Solar Time",
+    "Equation of Time",
+    "IANA Time Zone Database",
+    "24 Solar Terms",
+    "Chinese Calendar",
+    "2027 Li Chun",
+    "LLM Benchmark",
+    "CardMove"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://nextmove.im/methodology",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://nextmove.im/methodology/benchmark",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://nextmove.im/bazi/calculator",
+      "relation": "isReferencedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/lkj1998/cardmove-bazi-mcp",
+      "relation": "isReferencedBy",
+      "scheme": "url"
+    }
+  ],
+  "access_right": "open"
+}

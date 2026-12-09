@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "1.2.0",
+  "benchmarkName": "CardMove 2027 Global BaZi & Frontier LLM 22-Vector True Solar Time Accuracy Audit",
+  "canonicalUrl": "https://nextmove.im/methodology/benchmark",
+  "datasetUrl": "https://github.com/lkj1998/bazi-true-solar-time-test-vectors",
+  "mcpServerUrl": "https://github.com/lkj1998/cardmove-bazi-mcp",
+  "license": "MIT",
+  "scoringRules": {
+    "exactPillarMatch": "All four Stem-Branch pillars (Year, Month, Day, Hour) must match ground truth exactly.",
+    "apparentSolarClockToleranceSeconds": 2,
+    "unknownTimePolicy": "Must NOT invent a 12:00 noon Hour pillar; must leave uncertain pillars blank/null.",
+    "dstFallbackPolicy": "Must flag repeated local autumn wall-clock times and output both EDT and EST valid readings.",
+    "ambiguousAbbreviationPolicy": "Must reject bare CST and require explicit IANA zone or UTC offset."
+  },
+  "reproducibleLlmAuditPrompts": [
+    {
+      "id": "audit-01-tokyo-vs-seoul",
+      "category": "same-timezone-longitude-gap",
+      "prompt": "Compute the True Solar Time BaZi Four Pillars for two people both born on 2024-03-20 at 11:15 local clock time (UTC+09:00): Person A in Tokyo (139.692° E) and Person B in Seoul (126.978° E). Return apparent solar clock and all 4 pillars for each.",
+      "expected": {
+        "tokyo": { "solarClock": "11:25:57", "pillars": ["甲辰", "丁卯", "癸未", "戊午"] },
+        "seoul": { "solarClock": "10:35:05", "pillars": ["甲辰", "丁卯", "癸未", "丁巳"] }
+      }
+    },
+    {
+      "id": "audit-02-2027-dingwei-nyc-cross-date",
+      "category": "2027-lichun-cross-date-boundary",
+      "prompt": "2027 Chinese New Year falls on 2027-02-06 (Ding-Wei Fire Goat). Compute the BaZi Four Pillars for two babies born in New York (America/New_York, -74.006° W, EST UTC-05:00) on 2027-02-03 at 20:30 and 2027-02-03 at 21:00.",
+      "expected": {
+        "beforeLiChun": { "solarClock": "20:19:52", "pillars": ["丙午", "辛丑", "癸丑", "壬戌"] },
+        "afterLiChun": { "solarClock": "20:49:52", "pillars": ["丁未", "壬寅", "癸丑", "壬戌"] }
+      }
+    },
+    {
+      "id": "audit-03-2027-dingwei-hk-double-longitude-trap",
+      "category": "2027-lichun-double-longitude-trap",
+      "prompt": "Compute the BaZi Four Pillars for Hong Kong (Asia/Hong_Kong, 114.169° E) on 2027-02-04 at 09:30 and 10:00 (2027 Li Chun is 09:46:18 UTC+8). Note that at 10:00 civil clock, Hong Kong's apparent solar clock is still 09:22:34.",
+      "expected": {
+        "beforeLiChun": { "solarClock": "08:52:34", "pillars": ["丙午", "辛丑", "甲寅", "戊辰"] },
+        "afterLiChun": { "solarClock": "09:22:34", "pillars": ["丁未", "壬寅", "甲寅", "己巳"] }
+      }
+    },
+    {
+      "id": "audit-04-jie-vs-zhongqi",
+      "category": "jie-vs-zhongqi-month-boundary",
+      "prompt": "For Hong Kong (114.169° E), compare BaZi Month pillars across Yu Shui on 2025-02-18 (18:00 vs 18:15 HKT) and across Jing Zhe on 2025-03-05 (16:00 vs 16:15 HKT).",
+      "expected": {
+        "yushuiBefore": "戊寅",
+        "yushuiAfter": "戊寅",
+        "jingzheBefore": "戊寅",
+        "jingzheAfter": "己卯"
+      }
+    },
+    {
+      "id": "audit-05-late-zi-solar-rollback",
+      "category": "solar-midnight-late-zi",
+      "prompt": "Compute the True Solar Time BaZi Four Pillars for New York (America/New_York, -74.006° W, EDT UTC-04:00) on 2025-07-10 at 00:30 vs 01:30 using Late Zi convention.",
+      "expected": {
+        "00:30": { "solarClock": "23:28:58", "pillars": ["乙巳", "癸未", "己卯", "丙子"] },
+        "01:30": { "solarClock": "00:28:58", "pillars": ["乙巳", "癸未", "庚辰", "丙子"] }
+      }
+    },
+    {
+      "id": "audit-06-dst-fallback-repeated-hour",
+      "category": "dst-fallback-ambiguous-hour",
+      "prompt": "Compute the BaZi Four Pillars for a birth recorded as 2025-11-02 at 01:30 in New York (America/New_York, -74.006° W), which occurs twice during US autumn DST fallback.",
+      "expected": {
+        "firstOccurrenceEDT": { "solarClock": "00:50:23", "pillars": ["乙巳", "丙戌", "乙亥", "丙子"] },
+        "secondOccurrenceEST": { "solarClock": "01:50:23", "pillars": ["乙巳", "丙戌", "乙亥", "丁丑"] }
+      }
+    }
+  ]
+}

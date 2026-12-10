@@ -9,6 +9,8 @@ Open, reproducible astronomical and historical IANA time-zone benchmark vectors 
 Maintained by **[CardMove (formerly NextMove)](https://nextmove.im)** alongside our public engineering methodology and zero-signup browser-local calculators:
 
 - **2027 22-Vector Accuracy Audit & LLM Benchmark**: https://nextmove.im/methodology/benchmark
+- **2027 Fire Goat (Ding-Wei) & Period 9 Readiness Check (EN / JA / KO)**: https://nextmove.im/bazi/2027-fire-goat · [日本語](https://nextmove.im/ja/shichuu-suimei/2027-fire-goat) · [한국어](https://nextmove.im/ko/saju/2027-fire-goat)
+- **Interactive 1970–2030 Li Chun vs. Lunar New Year Zodiac Boundary Checker**: https://nextmove.im/learn/en/wuxing/11-chinese-zodiac-bazi-year
 - **Full Methodology & Edge Cases**: https://nextmove.im/methodology
 - **Free True Solar Time BaZi Calculator (browser-local, supports unknown birth time)**: https://nextmove.im/bazi/calculator
 - **Open-Source CardMove BaZi, Qi Men & I Ching MCP Server (MIT)**: https://github.com/lkj1998/cardmove-bazi-mcp

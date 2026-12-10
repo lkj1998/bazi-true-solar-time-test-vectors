@@ -13,7 +13,7 @@ Maintained by **[CardMove (formerly NextMove)](https://nextmove.im)** alongside 
 - **Interactive 1970–2030 Li Chun vs. Lunar New Year Zodiac Boundary Checker**: https://nextmove.im/learn/en/wuxing/11-chinese-zodiac-bazi-year
 - **Full Methodology & Edge Cases**: https://nextmove.im/methodology
 - **Free True Solar Time BaZi Calculator (browser-local, supports unknown birth time)**: https://nextmove.im/bazi/calculator
-- **Open-Source CardMove BaZi, Qi Men & I Ching MCP Server (MIT)**: https://github.com/lkj1998/cardmove-bazi-mcp
+- **Open-Source CardMove BaZi, Qi Men & I Ching MCP Server (MIT · `npx -y cardmove-bazi-mcp`)**: https://www.npmjs.com/package/cardmove-bazi-mcp · https://github.com/lkj1998/cardmove-bazi-mcp
 - **Free Embeddable Lunar Calendar & Daily I Ching Widgets**: https://nextmove.im/embed
 - **Tokyo vs. Seoul 51-Minute Hour Pillar Comparison**: https://nextmove.im/learn/en/wuxing/13-tokyo-seoul-hour-pillar
 - **Hourly Qi Men Dun Jia Nine Palaces Calculator**: https://nextmove.im/qimen/calculator

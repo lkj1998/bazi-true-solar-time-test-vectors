@@ -13,6 +13,9 @@ Maintained by **[CardMove (formerly NextMove)](https://nextmove.im)** alongside 
 - **Interactive 1970–2030 Li Chun vs. Lunar New Year Zodiac Boundary Checker**: https://nextmove.im/learn/en/wuxing/11-chinese-zodiac-bazi-year
 - **Full Methodology & Edge Cases**: https://nextmove.im/methodology
 - **Free True Solar Time BaZi Calculator (browser-local, supports unknown birth time)**: https://nextmove.im/bazi/calculator
+- **Open Cultural & Astronomical JSON Datasets (4 CORS-enabled downloads)**: https://nextmove.im/datasets
+- **Hosted Public Remote MCP Server (Streamable HTTP · Zero Auth)**: `https://nextmove.im/mcp` ([Glama Connector](https://glama.ai/mcp/connectors/im.nextmove/card-move-ba-zi-qi-men-i-ching-and-almanac) · [OpenAPI 3.1](https://nextmove.im/openapi.json))
+- **Open-Source Python SDK for OpenAI / Anthropic / LangChain / CrewAI (MIT)**: https://github.com/lkj1998/cardmove-bazi-python
 - **Open-Source CardMove BaZi, Qi Men & I Ching MCP Server (MIT · `npx -y cardmove-bazi-mcp`)**: https://www.npmjs.com/package/cardmove-bazi-mcp · https://github.com/lkj1998/cardmove-bazi-mcp
 - **Free Embeddable Lunar Calendar & Daily I Ching Widgets**: https://nextmove.im/embed
 - **Tokyo vs. Seoul 51-Minute Hour Pillar Comparison**: https://nextmove.im/learn/en/wuxing/13-tokyo-seoul-hour-pillar

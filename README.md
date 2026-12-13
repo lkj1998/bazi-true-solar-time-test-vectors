@@ -55,11 +55,31 @@ E = E(today) + (E(tomorrow) − E(today)) × utcDayFraction
 Apparent Solar Time = recordedClockTime + 4 × longitude − utcOffset + E
 ```
 
-## Run Zero-Dependency Verification (Node 20+)
+## Run Zero-Dependency Verification & LLM Hallucination Eval Harness (Node 20+)
 
+### 1. Local Exact-Second Mathematical Audit (`22 / 22`)
 ```bash
 npm test
 # or: node verify.mjs
+```
+
+### 2. Live Remote MCP Audit (Zero Auth, Zero API Key)
+Verify live deterministic compliance against `https://nextmove.im/mcp` (`verify_bazi_test_vectors`):
+```bash
+npm run eval:mcp
+```
+
+### 3. Benchmark Any Frontier or Local LLM Against Raw Calculation Hallucinations
+Test any OpenAI-compatible model (OpenAI, DeepSeek, Gemini, OpenRouter, or local Ollama) against the 6 astronomical edge-case prompts in [`audit-protocol.json`](./audit-protocol.json), or run `--mode compare` to compare raw LLM recall side-by-side against CardMove's deterministic MCP:
+```bash
+# OpenAI / OpenAI-compatible endpoint
+OPENAI_API_KEY=sk-... node eval-llm.mjs --mode llm --model gpt-4o
+
+# DeepSeek / OpenRouter / Local Ollama
+OPENAI_API_KEY=ollama node eval-llm.mjs --mode llm --base-url http://localhost:11434/v1 --model qwen2.5:14b
+
+# Side-by-side: Raw LLM vs Live CardMove MCP
+OPENAI_API_KEY=sk-... node eval-llm.mjs --mode compare --model gpt-4o
 ```
 
 All **22 reference vectors** in `test-vectors.json` verify to the exact second against CardMove's published methodology tables and Hong Kong Observatory almanac references. Reproducible LLM audit prompts are published in [`audit-protocol.json`](./audit-protocol.json).

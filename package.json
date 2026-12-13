@@ -1,6 +1,6 @@
 {
   "name": "bazi-true-solar-time-test-vectors",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "description": "Open reproducible True Solar Time (NOAA Equation of Time + IANA) and 2025/2027 24 Solar Terms boundary test vectors (22 cases) + LLM accuracy audit protocol for Chinese BaZi calculators.",
   "type": "module",
   "license": "MIT",
@@ -18,7 +18,9 @@
     "astronomy"
   ],
   "scripts": {
-    "test": "node verify.mjs"
+    "test": "node verify.mjs",
+    "eval:mcp": "node eval-llm.mjs --mode mcp",
+    "eval:llm": "node eval-llm.mjs --mode llm"
   },
   "engines": {
     "node": ">=20.0.0"

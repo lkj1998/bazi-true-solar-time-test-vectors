@@ -2,6 +2,8 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25019485.svg)](https://doi.org/10.5281/zenodo.25019485)
 [![Concept DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25019484.svg)](https://doi.org/10.5281/zenodo.25019484)
+[![Hugging Face Datasets](https://img.shields.io/badge/Hugging%20Face-Datasets%20CC--BY--4.0-ffd21e)](https://huggingface.co/datasets/cardmove/eastern-cultural-astronomical-datasets)
+[![PyPI version](https://img.shields.io/pypi/v/cardmove-bazi.svg)](https://pypi.org/project/cardmove-bazi/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-amber.svg)](./LICENSE)
 
 Open, reproducible astronomical and historical IANA time-zone benchmark vectors (`22` exact-second cases, **v1.2.0**, CERN Zenodo Academic DOI: [`10.5281/zenodo.25019485`](https://doi.org/10.5281/zenodo.25019485)) + LLM self-audit protocol (`audit-protocol.json`) for validating **Chinese Four Pillars (BaZi / 四柱推命 / 사주)**, **True (Apparent) Solar Time**, **2027 Ding-Wei (Fire Goat) Li Chun cross-date boundaries**, **DST Fallback Ambiguity**, and **24 Solar Terms (*Jie* vs. *Zhongqi*)** calculators and AI agents.
@@ -13,9 +15,9 @@ Maintained by **[CardMove (formerly NextMove)](https://nextmove.im)** alongside 
 - **Interactive 1970–2030 Li Chun vs. Lunar New Year Zodiac Boundary Checker**: https://nextmove.im/learn/en/wuxing/11-chinese-zodiac-bazi-year
 - **Full Methodology & Edge Cases**: https://nextmove.im/methodology
 - **Free True Solar Time BaZi Calculator (browser-local, supports unknown birth time)**: https://nextmove.im/bazi/calculator
-- **Open Cultural & Astronomical JSON Datasets (4 CORS-enabled downloads)**: https://nextmove.im/datasets
-- **Hosted Public Remote MCP Server (Streamable HTTP · Zero Auth)**: `https://nextmove.im/mcp` ([Glama Connector](https://glama.ai/mcp/connectors/im.nextmove/card-move-ba-zi-qi-men-i-ching-and-almanac) · [OpenAPI 3.1](https://nextmove.im/openapi.json))
-- **Open-Source Python SDK for OpenAI / Anthropic / LangChain / CrewAI (MIT)**: https://github.com/lkj1998/cardmove-bazi-python
+- **Open Cultural & Astronomical JSON Datasets (4 CORS-enabled downloads + 6-config Hugging Face mirror)**: https://nextmove.im/datasets · https://huggingface.co/datasets/cardmove/eastern-cultural-astronomical-datasets
+- **Hosted Public Remote MCP Server (Streamable HTTP · Zero Auth)**: `https://nextmove.im/mcp` ([Glama Official Connector (All 5 Tools Grade A)](https://glama.ai/mcp/connectors/io.github.lkj1998/cardmove-bazi-mcp) · [OpenAPI 3.1](https://nextmove.im/openapi.json))
+- **Open-Source Python SDK for OpenAI / Anthropic / LangChain / CrewAI (PyPI `pip install cardmove-bazi` · MIT)**: https://pypi.org/project/cardmove-bazi/ · https://github.com/lkj1998/cardmove-bazi-python
 - **Open-Source CardMove BaZi, Qi Men & I Ching MCP Server (MIT · `npx -y cardmove-bazi-mcp`)**: https://www.npmjs.com/package/cardmove-bazi-mcp · https://github.com/lkj1998/cardmove-bazi-mcp
 - **Free Embeddable Lunar Calendar & Daily I Ching Widgets**: https://nextmove.im/embed
 - **Tokyo vs. Seoul 51-Minute Hour Pillar Comparison**: https://nextmove.im/learn/en/wuxing/13-tokyo-seoul-hour-pillar

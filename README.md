@@ -3,6 +3,7 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25019485.svg)](https://doi.org/10.5281/zenodo.25019485)
 [![Concept DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25019484.svg)](https://doi.org/10.5281/zenodo.25019484)
 [![Hugging Face Datasets](https://img.shields.io/badge/Hugging%20Face-Datasets%20CC--BY--4.0-ffd21e)](https://huggingface.co/datasets/cardmove/eastern-cultural-astronomical-datasets)
+[![Hugging Face Space](https://img.shields.io/badge/Hugging%20Face-Live%20MCP%20Playground-ff9d00)](https://huggingface.co/spaces/cardmove/bazi-qimen-iching-mcp)
 [![PyPI version](https://img.shields.io/pypi/v/cardmove-bazi.svg)](https://pypi.org/project/cardmove-bazi/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-amber.svg)](./LICENSE)
 
@@ -16,7 +17,7 @@ Maintained by **[CardMove (formerly NextMove)](https://nextmove.im)** alongside 
 - **Full Methodology & Edge Cases**: https://nextmove.im/methodology
 - **Free True Solar Time BaZi Calculator (browser-local, supports unknown birth time)**: https://nextmove.im/bazi/calculator
 - **Open Cultural & Astronomical JSON Datasets (4 CORS-enabled downloads + 6-config Hugging Face mirror)**: https://nextmove.im/datasets · https://huggingface.co/datasets/cardmove/eastern-cultural-astronomical-datasets
-- **Hosted Public Remote MCP Server (Streamable HTTP · Zero Auth)**: `https://nextmove.im/mcp` ([Glama Official Connector (All 5 Tools Grade A)](https://glama.ai/mcp/connectors/io.github.lkj1998/cardmove-bazi-mcp) · [OpenAPI 3.1](https://nextmove.im/openapi.json))
+- **Hosted Public Remote MCP Server (Streamable HTTP · Zero Auth)**: `https://nextmove.im/mcp` ([Glama Official Connector (All 5 Tools Grade A)](https://glama.ai/mcp/connectors/io.github.lkj1998/cardmove-bazi-mcp) · [Live Hugging Face Playground Space](https://huggingface.co/spaces/cardmove/bazi-qimen-iching-mcp) · [OpenAPI 3.1](https://nextmove.im/openapi.json))
 - **Open-Source Python SDK for OpenAI / Anthropic / LangChain / CrewAI (PyPI `pip install cardmove-bazi` · MIT)**: https://pypi.org/project/cardmove-bazi/ · https://github.com/lkj1998/cardmove-bazi-python
 - **Open-Source CardMove BaZi, Qi Men & I Ching MCP Server (MIT · `npx -y cardmove-bazi-mcp`)**: https://www.npmjs.com/package/cardmove-bazi-mcp · https://github.com/lkj1998/cardmove-bazi-mcp
 - **Free Embeddable Lunar Calendar & Daily I Ching Widgets**: https://nextmove.im/embed
